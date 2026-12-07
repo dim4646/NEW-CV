@@ -64,7 +64,7 @@ def block(title, items):
     return [Paragraph(e(title), sub_st)] + bullets(items, cb_st)
 
 
-def build(data, out):
+def build(data, out, cert_right_order=("hanwha", "networking")):
     p, c = data["person"], data["contact"]
     footer_text = f"{p['name']} · {p['title']} · {c['location_short']}"
 
@@ -122,7 +122,7 @@ def build(data, out):
                                for ed in data["education"]])
     left += block("Licences", [cvdata.licence_pdf(l) for l in data["licences"]])
     right = []
-    for gid, col in (("security", left), ("hanwha", right), ("networking", right)):
+    for gid, col in [("security", left)] + [(g, right) for g in cert_right_order]:
         g = certs[gid]
         col += block(g["title"], [n for n in map(cvdata.cert_pdf_name, g["items"]) if n])
     for g in data["certifications"]:  # any new group added later goes to the right column

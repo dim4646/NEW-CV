@@ -5,7 +5,7 @@
 ## Workflow (every change)
 
 1. Edit **only** `data/cv-data.json`
-2. Run `python3 scripts/build_all.py` (needs `pip install reportlab`)
+2. Run `python3 scripts/build_all.py` (needs `pip install reportlab`) — also rebuilds the tailored PDF variants in `data/variants/` (TRT → `~/Desktop/cv/Dimokritos_Kallionakis_CV_TRT.pdf`, local only, never on the site)
 3. Check: PDF is 2 pages and reads correctly · `index.html` · `protected/full-profile.html`
 4. Update this file (open items + changelog)
 5. Commit and push to `main` → Netlify deploys automatically
@@ -31,6 +31,7 @@ Notes:
 
 | Date | Change |
 |------|--------|
+| 2026-12-07 | TRT CV (network/field-focused) brought into the system: `data/variants/trt.json` overlay (title, summary, skills order, bullets) + `scripts/make_variant.py`; built by `build_all.py`. Verified identical to the 4/12 TRT apart from the new Cert II + Cisco (2023). If a job is added/removed, update the variant's `bullets_pdf`. |
 | 2026-12-07 | Added CPP20218 Certificate II in Security Operations (AQF, Five Star Training Academy, 2025) to Education. Cisco course dates added (site: Aug/Sep/Oct 2023; PDF: 2023). All cert PDFs collected locally in ~/Certificates (not in repo). Still missing proof files: Inner Range Integriti, AXIS Optimizer, Fortinet (only badge PNG), licence/card photos. |
 | 2026-11-12 | Access requests now need Dimos's approval: visitor request → Telegram/email to Dimos with Approve/Reject (confirmation page, 7-day expiry) → on approve the visitor gets the 24-hour link. OWNER_EMAIL set in Netlify. |
 | 2026-11-12 | Updated CV sent to AustCorp; EWPA renewal request sent. |

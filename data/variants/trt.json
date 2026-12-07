@@ -1,0 +1,59 @@
+{
+  "_readme": "TRT variant (network/field-focused CV). Overlay on data/cv-data.json: everything not listed here (education, licences, certifications, contact, dates) comes from the main file, so new certs appear automatically. Build: python3 scripts/make_variant.py trt  (also run by build_all.py). PDF only, never published on the site.",
+  "output": "~/Desktop/cv/Dimokritos_Kallionakis_CV_TRT.pdf",
+  "title": "Senior Security & Network Field Technician",
+  "summary_pdf": "Senior Security & Network Field Technician with 20+ years of hands-on, on-site experience across IP network infrastructure and electronic security systems in Australia and Greece. Strong in field service: installation, commissioning, fault diagnosis and preventative maintenance of networked devices on live, high-availability and regulated sites, with minimal disruption to the client. Skilled in network configuration (VLANs, VPN/firewalls, wireless site surveys) and in supporting large sites with 50–100+ devices each. Background includes running a private electronics business in Greece (2003–2015), delivering network infrastructure and municipal broadband (MAN) projects with wireless and fibre-optic Point-to-Point links. Clear technical reporting, customer-focused and comfortable working independently across the Gold Coast and Brisbane.",
+  "skills_order": [
+    "Networking",
+    "Field & Service Skills",
+    "Enterprise Environments",
+    "CCTV & Surveillance",
+    "Access Control & Intercom",
+    "Alarm Systems",
+    "Automation & Scripting"
+  ],
+  "skill_tags_insert": {
+    "Networking": {
+      "after": "SD-WAN",
+      "tags": [
+        "IP Network Infrastructure"
+      ]
+    },
+    "Field & Service Skills": {
+      "after": null,
+      "tags": [
+        "On-site Installation & Commissioning",
+        "Hardware Fault Diagnosis & Replacement"
+      ]
+    }
+  },
+  "bullets_pdf": [
+    [
+      "Working directly with clients across the Gold Coast and Brisbane, providing on-site service, preventative maintenance and installation of networked CCTV/surveillance, access control, intercom and alarm systems.",
+      "Diagnosing and resolving hardware and network faults on site, restoring full operation with minimal disruption to the client, with clear technical reporting on completed work."
+    ],
+    [
+      "Troubleshooting and maintenance of IP network infrastructure supporting enterprise CCTV/surveillance, access control and intercom systems.",
+      "Service, fault diagnosis and resolution of surveillance and electronic security systems across 10–30 commercial and residential sites, managing 50–100+ devices per site on average.",
+      "Diagnosing complex faults on live systems while maintaining continuous operation and system availability.",
+      "Preventative maintenance including camera inspections, equipment replacement, system adjustments and image optimisation.",
+      "Upgraded Meriton Suites Southport to Network Optix Nx Witness, including 280+ cameras across the 55-storey Sundale tower.",
+      "Providing technical support to service, network and project teams; preparing technical reports and compliance documentation."
+    ],
+    [
+      "Troubleshooting IP cameras, VMS platforms and network-related issues; programming and support of Urmet intercom and IP-based systems.",
+      "Installation, testing and commissioning of surveillance and terminal devices.",
+      "Service and maintenance of CCTV/surveillance, access control, alarm and intercom systems across major residential precincts in Sydney and Canberra (Opal Tower, Granville Place, Burwood Grand, WOVA and more).",
+      "Subcontractor on projects for Amazon, Fredon and Next Security."
+    ],
+    [
+      "Development of municipal broadband infrastructure with specialisation in Metropolitan Area Networks (MAN), including high-speed wireless and fibre-optic Point-to-Point links interconnecting public buildings.",
+      "Design, implementation and maintenance of network infrastructure; end-to-end technical support and customer management.",
+      "Installation and maintenance of CCTV, telecommunications, antenna and alarm systems in residential, commercial and industrial environments."
+    ]
+  ],
+  "cert_right_order": [
+    "networking",
+    "hanwha"
+  ]
+}
