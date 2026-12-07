@@ -31,6 +31,7 @@ Notes:
 
 | Date | Change |
 |------|--------|
+| 2026-12-07 | Added CPP20218 Certificate II in Security Operations (AQF, Five Star Training Academy, 2025) to Education. Cisco course dates added (site: Aug/Sep/Oct 2023; PDF: 2023). All cert PDFs collected locally in ~/Certificates (not in repo). Still missing proof files: Inner Range Integriti, AXIS Optimizer, Fortinet (only badge PNG), licence/card photos. |
 | 2026-11-12 | Access requests now need Dimos's approval: visitor request → Telegram/email to Dimos with Approve/Reject (confirmation page, 7-day expiry) → on approve the visitor gets the 24-hour link. OWNER_EMAIL set in Netlify. |
 | 2026-11-12 | Updated CV sent to AustCorp; EWPA renewal request sent. |
 | 2026-11-12 | Skills: "AI & Automation" → "Automation & Scripting" (Python, Automation Scripting, Network Monitoring, GitHub). PDF: three Cisco courses merged into one line (site keeps them separate). |

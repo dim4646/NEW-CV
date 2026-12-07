@@ -280,6 +280,15 @@
         "pdf": "Heraklion, Crete"
       },
       "year": "2001"
+    },
+    {
+      "title": "CPP20218 Certificate II in Security Operations (AQF)",
+      "school": "Five Star Training Academy",
+      "location": {
+        "pdf": "Gold Coast, QLD",
+        "web": "Gold Coast, QLD, Australia"
+      },
+      "year": "2025"
     }
   ],
   "licences": [
@@ -342,21 +351,21 @@
         {
           "icon": "🌐",
           "name": {
-            "web": "Cisco – Introduction to Cybersecurity",
+            "web": "Cisco – Introduction to Cybersecurity (Aug 2023)",
             "pdf": null
           }
         },
         {
           "icon": "🌐",
           "name": {
-            "web": "Cisco – Networking Basics",
+            "web": "Cisco – Networking Basics (Sep 2023)",
             "pdf": null
           }
         },
         {
           "icon": "🌐",
           "name": {
-            "web": "Cisco – Networking Devices & Initial Configuration",
+            "web": "Cisco – Networking Devices & Initial Configuration (Oct 2023)",
             "pdf": null
           }
         },
@@ -364,7 +373,7 @@
           "icon": "🌐",
           "name": {
             "web": null,
-            "pdf": "Cisco Networking Academy – Introduction to Cybersecurity · Networking Basics · Networking Devices & Initial Configuration"
+            "pdf": "Cisco Networking Academy – Introduction to Cybersecurity · Networking Basics · Networking Devices & Initial Configuration (2023)"
           }
         }
       ]
